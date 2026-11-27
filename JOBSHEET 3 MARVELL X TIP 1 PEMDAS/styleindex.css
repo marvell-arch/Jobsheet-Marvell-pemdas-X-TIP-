@@ -1,0 +1,53 @@
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: #000000;
+    font-family: 'Creato Display', sans-serif;
+    color: #f5f3f3;
+    margin: 0;
+    padding: 20px;
+}
+
+.cv-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cv-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5e5e5e;
+}
+
+.cv-card {
+    background-color: #535353;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 18px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-item {
+    flex: 1;
+    min-width: 120px;
+    background-color: #f2f8f6;
+    color: #000000;
+    font-weight: 700;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}

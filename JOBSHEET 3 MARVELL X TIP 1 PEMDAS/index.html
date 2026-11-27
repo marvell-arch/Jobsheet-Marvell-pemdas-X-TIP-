@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Online - Marvell</title>
+    <link rel="stylesheet" href="styleindex.css">
+</head>
+
+<body>
+
+    <div class="cv-container">
+
+        <!-- Tombol Dark Mode -->
+        <div class="toggle-container">
+            <button id="themeToggleBtn" class="btn-toggle">
+                Switch to Dark Mode
+            </button>
+        </div>
+
+        <!-- Header -->
+        <header class="cv-header">
+            <h1>Marvell</h1>
+            <p>Junior Web Developer | Siswa RPL X</p>
+        </header>
+
+        <!-- Tentang Saya -->
+        <section class="cv-card">
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya adalah siswa SMK jurusan Rekayasa Perangkat Lunak (RPL)
+                yang berfokus pada pengembangan web frontend.
+                Suka mempelajari hal baru dan memecahkan masalah melalui kode.
+            </p>
+        </section>
+
+        <!-- Pendidikan -->
+        <section class="cv-card">
+            <h2>Riwayat Pendidikan</h2>
+            <p>
+                <strong>SMK Negeri 1 RPL City</strong>
+                - Rekayasa Perangkat Lunak (2025 - Sekarang)
+            </p>
+        </section>
+
+        <!-- Keahlian -->
+        <section class="cv-card">
+            <h2>Keahlian Utama</h2>
+
+            <div class="skills-container">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3 Layouting</div>
+                <div class="skill-item">Responsive Design</div>
+                <div class="skill-item">Git & GitHub</div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="jsindex.js"></script>
+
+</body>
+</html>
+    <script>
+        const btn = document.getElementById("themeToggleBtn");
+        let dark = false;
+
+        btn.addEventListener("click", function() {
+            dark = !dark;
+
+            if (dark) {
+                document.body.style.backgroundColor = "#1a1a1a";
+                document.body.style.color = "#ffffff";
+                btn.textContent = "Switch to Light Mode";
+            } else {
+                document.body.style.backgroundColor = "#ffffff";
+                document.body.style.color = "#000000";
+                btn.textContent = "Switch to Dark Mode";
+            }
+        });
+    </script>
